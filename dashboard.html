@@ -1,0 +1,105 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Dashboard | ScamShield</title>
+        <link href="css/style.css" rel="stylesheet" />
+        <link href="css/dashboard.css" rel="stylesheet" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="logo">
+                <i aria-hidden="true" class="fa-solid fa-shield-halved"></i>
+                ScamShield
+            </div>
+
+            <nav aria-label="Main navigation" class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="checker.html">Scam Checker</a>
+                <a href="report.html">Report Scam</a>
+                <a href="library.html">Scam Library</a>
+                <a href="safety.html">Safety Guide</a>
+                <a aria-current="page" class="active" href="dashboard.html">Dashboard</a>
+            </nav>
+            <button
+                aria-controls="navLinks"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+                class="menu-btn"
+                id="menuBtn"
+                type="button"
+            >
+                <i aria-hidden="true" class="fa-solid fa-bars"></i>
+                Menu
+            </button>
+        </header>
+        <section class="dashboard-section">
+            <h1>ScamShield Dashboard</h1>
+            <p class="dashboard-subtitle">Overview of reports submitted in this browser.</p>
+            <!-- STATISTICS -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i aria-hidden="true" class="fa-solid fa-file-lines"></i>
+                    <h3>Total Reports</h3>
+                    <p id="totalReports">0</p>
+                </div>
+                <div class="stat-card">
+                    <i aria-hidden="true" class="fa-solid fa-tags"></i>
+                    <h3>Scam Categories</h3>
+                    <p id="totalCategories">0</p>
+                </div>
+                <div class="stat-card">
+                    <i aria-hidden="true" class="fa-solid fa-calendar"></i>
+                    <h3>Latest Report</h3>
+                    <p id="latestReport">None</p>
+                </div>
+            </div>
+            <!-- CHARTS -->
+            <div class="chart-grid">
+                <div class="chart-card">
+                    <h2>Reports by Category</h2>
+                    <div class="chart-container">
+                        <canvas
+                            aria-label="Number of reports by category"
+                            id="categoryChart"
+                            role="img"
+                        ></canvas>
+                    </div>
+                    <p id="chartSummary"></p>
+                </div>
+            </div>
+            <!-- RECENT REPORTS -->
+            <div class="recent-reports">
+                <h2>Recent Reports</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Report ID</th>
+                                <th scope="col">Company</th>
+                                <th scope="col">Job Title</th>
+                                <th scope="col">Category</th>
+                                <th scope="col">Date</th>
+                                <th scope="col">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reportTable"></tbody>
+                    </table>
+                </div>
+                <p hidden="" id="emptyMessage">No reports have been submitted yet.</p>
+            </div>
+        </section>
+        <footer class="footer">
+            <p>© <span id="year"></span> ScamShield. Stay Alert. Stay Safe.</p>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="js/main.js"></script>
+        <script src="js/dashboard.js"></script>
+    </body>
+</html>

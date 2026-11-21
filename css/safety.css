@@ -1,0 +1,96 @@
+/* Hero */
+
+.safety-hero {
+    background: #142c50;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.safety-hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.safety-hero p {
+    font-size: 16px;
+}
+
+/* Safety section */
+
+.safety-section {
+    background: #f5f7fb;
+    padding: 50px 7%;
+}
+
+.safety-section > h2 {
+    text-align: center;
+    color: #142c50;
+    margin-bottom: 35px;
+}
+
+/* Safety cards */
+
+.safety-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.safety-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.safety-card i {
+    font-size: 30px;
+    color: #2369ce;
+    margin-bottom: 18px;
+}
+
+.safety-card h3 {
+    color: #142c50;
+    margin-bottom: 12px;
+}
+
+.safety-card p {
+    color: #526078;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Warning box */
+
+.safety-warning {
+    background: #eaf2ff;
+    border-left: 5px solid #2369ce;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 6px;
+}
+
+.safety-warning h2 {
+    color: #142c50;
+    margin-bottom: 10px;
+}
+
+.safety-warning p {
+    color: #334155;
+    line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+    .safety-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .safety-grid {
+        grid-template-columns: 1fr;
+    }
+}

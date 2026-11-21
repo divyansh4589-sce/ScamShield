@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report a Scam | ScamShield</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/report.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            ScamShield
+        </div>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="checker.html">Scam Checker</a>
+            <a href="report.html" class="active">Report Scam</a>
+            <a href="library.html">Scam Library</a>
+            <a href="safety.html">Safety Guide</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="report-hero">
+
+        <h1>Report a Suspicious Job</h1>
+
+        <p>
+            Help others stay safe by sharing suspicious recruitment
+            offers and job listings.
+        </p>
+
+    </section>
+
+
+    <!-- REPORT FORM -->
+    <section class="report-section">
+
+        <div class="report-container">
+
+            <div class="report-heading">
+                <h2>Submit a Report</h2>
+
+                <p>
+                    Provide the details below. Avoid sharing your
+                    personal passwords, financial information, or
+                    other sensitive details.
+                </p>
+            </div>
+
+
+            <form id="reportForm">
+
+                <!-- COMPANY NAME -->
+                <div class="form-group">
+
+                    <label for="company">Company / Recruiter Name *</label>
+
+                    <input
+                        type="text"
+                        id="company"
+                        name="company"
+                        placeholder="Enter company or recruiter name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- JOB TITLE -->
+                <div class="form-group">
+
+                    <label for="jobTitle">Job Title *</label>
+
+                    <input
+                        type="text"
+                        id="jobTitle"
+                        name="jobTitle"
+                        placeholder="Example: Data Entry Operator"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="form-group">
+
+                    <label for="email">Recruiter Email / Contact</label>
+
+                    <input
+                        type="text"
+                        id="email"
+                        name="email"
+                        placeholder="Enter suspicious email or contact"
+                    >
+
+                </div>
+
+
+                <!-- SCAM CATEGORY -->
+                <div class="form-group">
+
+                    <label for="category">Scam Category *</label>
+
+                    <select id="category" name="category" required>
+
+                        <option value="">Select a category</option>
+
+                        <option value="Payment Scam">Payment Scam</option>
+
+                        <option value="Fake Job Offer">Fake Job Offer</option>
+
+                        <option value="Data Entry Scam">Data Entry Scam</option>
+
+                        <option value="Work From Home Scam">Work From Home Scam</option>
+
+                        <option value="Identity Theft">Identity Theft</option>
+
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- JOB DESCRIPTION -->
+                <div class="form-group">
+
+                    <label for="description">Describe the Suspicious Activity *</label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="5"
+                        placeholder="Explain why you think this job offer is suspicious..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- EVIDENCE UPLOAD -->
+                <div class="form-group">
+
+                    <label for="evidence">Upload Evidence (Optional)</label>
+
+                    <input
+                        type="file"
+                        id="evidence"
+                        name="evidence"
+                        accept="image/*,.pdf"
+                    >
+
+                    <small>
+                        You can upload a screenshot or PDF.
+                        Do not upload documents containing private information.
+                    </small>
+
+                </div>
+
+
+                <!-- CONSENT -->
+                <div class="form-group checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="confirm"
+                        name="confirm"
+                        required
+                    >
+
+                    <label for="confirm">
+                        I confirm that the information provided is accurate
+                        to the best of my knowledge.
+                    </label>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+                <button type="submit" class="submit-btn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Submit Report
+
+                </button>
+
+            </form>
+
+
+            <!-- SUCCESS MESSAGE -->
+            <div id="successMessage" class="success-message" hidden>
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h3>Report Submitted Successfully!</h3>
+
+                <p id="reportId"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span id="year"></span> ScamShield.
+            Stay Alert. Stay Safe.
+        </p>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/report.js"></script>
+
+</body>
+
+</html>

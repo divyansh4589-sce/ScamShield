@@ -1,0 +1,153 @@
+.checker-hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f3f7ff;
+}
+
+.checker-hero h1 {
+    font-size: 40px;
+    color: #142c50;
+    margin: 15px 0;
+}
+
+.checker-hero h1 span {
+    color: #1d5fbf;
+}
+
+.checker-hero p {
+    color: #526078;
+}
+
+.checker-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+#checkerForm,
+.result-box {
+    padding: 35px;
+    background: white;
+    border: 1px solid #e9eef7;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px #152b5010;
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    color: #142c50;
+    margin-bottom: 5px;
+}
+
+.form-heading p {
+    color: #526078;
+    font-size: 14px;
+}
+
+.question {
+    padding: 22px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.question h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #243b5a;
+}
+
+.question label {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 12px 0;
+    font-size: 14px;
+    color: #526078;
+    cursor: pointer;
+}
+
+.question input {
+    accent-color: #1d5fbf;
+    width: 16px;
+    height: 16px;
+}
+
+#checkerForm button {
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 30px;
+}
+
+.result-box h2 {
+    color: #142c50;
+}
+
+#riskScore {
+    font-size: 40px;
+    font-weight: bold;
+    color: #1d5fbf;
+    margin: 15px 0;
+}
+
+#riskMessage {
+    color: #526078;
+    margin: 10px 0;
+}
+
+#warningList {
+    margin: 20px 0;
+}
+
+.warning-item {
+    padding: 12px;
+    margin: 8px 0;
+    background: #fff5e8;
+    border-radius: 7px;
+    color: #9a5b12;
+    font-size: 14px;
+}
+
+.safe-item {
+    background: #e9f8f0;
+    color: #167347;
+}
+
+#resetBtn {
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .checker-hero h1 {
+        font-size: 30px;
+    }
+
+    #checkerForm,
+    .result-box {
+        padding: 22px;
+    }
+}
+.result-box {
+    animation: resultAppear 0.4s ease;
+}
+
+@keyframes resultAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-box[hidden] {
+    display: none;
+}

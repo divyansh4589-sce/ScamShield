@@ -1,0 +1,163 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Scam Checker | ScamShield</title>
+        <link href="css/style.css" rel="stylesheet" />
+        <link href="css/checker.css" rel="stylesheet" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="logo">
+                <i aria-hidden="true" class="fa-solid fa-shield-halved"></i>
+                ScamShield
+            </div>
+            <nav aria-label="Main navigation" class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a aria-current="page" class="active" href="checker.html">Scam Checker</a>
+                <a href="report.html">Report Scam</a>
+                <a href="library.html">Scam Library</a>
+                <a href="safety.html">Safety Guide</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+
+            <button
+                aria-controls="navLinks"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+                class="menu-btn"
+                id="menuBtn"
+                type="button"
+            >
+                <i aria-hidden="true" class="fa-solid fa-bars"></i>
+                Menu
+            </button>
+        </header>
+        <section class="checker-hero">
+            <span class="tag">JOB VERIFICATION TOOL</span>
+            <h1>Is This Job Offer <span>Safe?</span></h1>
+            <p>
+                Answer a few questions about a job offer to identify potential recruitment warning
+                signs.
+            </p>
+        </section>
+        <main class="checker-container">
+            <form id="checkerForm">
+                <div class="form-heading">
+                    <h2>Job Offer Assessment</h2>
+                    <p>Answer honestly based on the offer you received.</p>
+                </div>
+                <div class="question">
+                    <h3>1. Is the recruiter asking you to pay money?</h3>
+                    <label>
+                        <input name="payment" required="" type="radio" value="yes" />
+                        Yes
+                    </label>
+                    <label>
+                        <input name="payment" type="radio" value="no" />
+                        No
+                    </label>
+                    <label>
+                        <input name="payment" type="radio" value="unknown" />
+                        Not sure
+                    </label>
+                </div>
+                <div class="question">
+                    <h3>2. Does the recruiter use an official company email?</h3>
+                    <label>
+                        <input name="email" required="" type="radio" value="yes" />
+                        Yes, verified official domain
+                    </label>
+                    <label>
+                        <input name="email" type="radio" value="no" />
+                        No, personal or suspicious email
+                    </label>
+                    <label>
+                        <input name="email" type="radio" value="unknown" />
+                        Not sure
+                    </label>
+                </div>
+                <div class="question">
+                    <h3>3. Is the salary unusually high for the role?</h3>
+                    <label>
+                        <input name="salary" required="" type="radio" value="yes" />
+                        Yes
+                    </label>
+                    <label>
+                        <input name="salary" type="radio" value="no" />
+                        No
+                    </label>
+                    <label>
+                        <input name="salary" type="radio" value="unknown" />
+                        Not sure
+                    </label>
+                </div>
+                <div class="question">
+                    <h3>4. Was there a proper interview process?</h3>
+                    <label>
+                        <input name="interview" required="" type="radio" value="yes" />
+                        Yes
+                    </label>
+                    <label>
+                        <input name="interview" type="radio" value="no" />
+                        No, I received an offer directly
+                    </label>
+                    <label>
+                        <input name="interview" type="radio" value="unknown" />
+                        Not sure
+                    </label>
+                </div>
+                <div class="question">
+                    <h3>5. Is the job description clear and detailed?</h3>
+                    <label>
+                        <input name="description" required="" type="radio" value="yes" />
+                        Yes
+                    </label>
+                    <label>
+                        <input name="description" type="radio" value="no" />
+                        No
+                    </label>
+                    <label>
+                        <input name="description" type="radio" value="unknown" />
+                        Not sure
+                    </label>
+                </div>
+                <button class="primary-btn" type="submit">
+                    Analyze Job Offer
+                    <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+            <div aria-live="polite" class="result-box" hidden="" id="result">
+                <h2>Assessment Result</h2>
+                <div id="riskScore"></div>
+                <h3 id="riskTitle"></h3>
+                <p id="riskMessage"></p>
+                <div id="warningList"></div>
+                <button class="secondary-btn" id="resetBtn" type="button">Check Another Job</button>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="footer-logo">
+                <i aria-hidden="true" class="fa-solid fa-shield-halved"></i>
+                ScamShield
+            </div>
+            <p>Building awareness. Supporting safer careers.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="safety.html">Safety Guide</a>
+                <a href="library.html">Scam Library</a>
+            </div>
+            <p class="copyright">
+                © <span id="year"></span> ScamShield. Educational frontend project.
+            </p>
+        </footer>
+        <script src="js/main.js"></script>
+        <script src="js/checker.js"></script>
+    </body>
+</html>

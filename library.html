@@ -1,0 +1,113 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Scam Library | ScamShield</title>
+        <link href="css/style.css" rel="stylesheet" />
+        <link href="css/library.css" rel="stylesheet" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="logo">
+                <i aria-hidden="true" class="fa-solid fa-shield-halved"></i>
+                ScamShield
+            </div>
+
+            <nav aria-label="Main navigation" class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="checker.html">Scam Checker</a>
+                <a href="report.html">Report Scam</a>
+                <a aria-current="page" class="active" href="library.html">Scam Library</a>
+                <a href="safety.html">Safety Guide</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+            <button
+                aria-controls="navLinks"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+                class="menu-btn"
+                id="menuBtn"
+                type="button"
+            >
+                <i aria-hidden="true" class="fa-solid fa-bars"></i>
+                Menu
+            </button>
+        </header>
+        <section class="library-hero">
+            <h1>Scam Awareness Library</h1>
+            <p>Learn about common job scams and understand their warning signs.</p>
+        </section>
+        <section class="library-section">
+            <div class="library-search">
+                <input
+                    aria-label="Search scams"
+                    id="searchInput"
+                    placeholder="Search scams..."
+                    type="text"
+                />
+                <select aria-label="Filter by scam category" id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="payment">Payment Scam</option>
+                    <option value="fake">Fake Job</option>
+                    <option value="online">Online Scam</option>
+                </select>
+            </div>
+            <div class="library-grid" id="libraryGrid">
+                <div class="scam-card" data-category="payment">
+                    <i aria-hidden="true" class="fa-solid fa-money-bill-wave"></i>
+                    <h3>Registration Fee Scam</h3>
+                    <p>Recruiters demand money for registration or job confirmation.</p>
+                    <h4>Warning Signs</h4>
+                    <p>Payment requested before an interview or employment contract.</p>
+                </div>
+                <div class="scam-card" data-category="fake">
+                    <i aria-hidden="true" class="fa-solid fa-briefcase"></i>
+                    <h3>Fake Job Offer</h3>
+                    <p>Scammers send fake offer letters using company names.</p>
+                    <h4>Warning Signs</h4>
+                    <p>Unverified recruiter and suspicious communication.</p>
+                </div>
+                <div class="scam-card" data-category="online">
+                    <i aria-hidden="true" class="fa-solid fa-laptop"></i>
+                    <h3>Work From Home Scam</h3>
+                    <p>Fake online jobs promise unusually high earnings for simple tasks.</p>
+                    <h4>Warning Signs</h4>
+                    <p>Advance payments or requests to deposit money to unlock tasks.</p>
+                </div>
+                <div class="scam-card" data-category="fake">
+                    <i aria-hidden="true" class="fa-solid fa-building"></i>
+                    <h3>Fake Company Website</h3>
+                    <p>Scammers create websites that imitate real organizations.</p>
+                    <h4>Warning Signs</h4>
+                    <p>Lookalike domains and missing official company information.</p>
+                </div>
+                <div class="scam-card" data-category="online">
+                    <i aria-hidden="true" class="fa-solid fa-user-secret"></i>
+                    <h3>Identity Theft</h3>
+                    <p>Fake recruiters request sensitive personal documents unnecessarily.</p>
+                    <h4>Warning Signs</h4>
+                    <p>Requests for OTPs, passwords or banking credentials.</p>
+                </div>
+                <div class="scam-card" data-category="payment">
+                    <i aria-hidden="true" class="fa-solid fa-credit-card"></i>
+                    <h3>Training Fee Scam</h3>
+                    <p>Recruiters demand payment for mandatory training or certificates.</p>
+                    <h4>Warning Signs</h4>
+                    <p>Unclear training details and pressure to pay quickly.</p>
+                </div>
+            </div>
+            <p hidden="" id="noResults" role="status">No matching scams found.</p>
+        </section>
+        <footer class="footer">
+            <p>© <span id="year"></span> ScamShield. Stay Alert. Stay Safe.</p>
+        </footer>
+        <script src="js/main.js"></script>
+        <script src="js/library.js"></script>
+    </body>
+</html>
