@@ -199,7 +199,7 @@ checkerForm.addEventListener("submit", function (event) {
 
     if (unknownAnswers > 0) {
         warnings.push(
-            "Some details are unknown. Verify them before trusting the offer; unknown answers do not add points to this score."
+            "Some details are unknown. Verify them before trusting the offer, Unknown answers do not add points to this score."
         );
     }
 
