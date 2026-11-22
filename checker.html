@@ -54,6 +54,28 @@
                     <p>Answer honestly based on the offer you received.</p>
                 </div>
                 <div class="question">
+                    <h3>Job Post Link (Optional)</h3>
+                    <p>Paste the link to the job advertisement you want to check.</p>
+
+                    <input
+                        type="url"
+                        id="jobUrl"
+                        name="jobUrl"
+                        class="url-input"
+                        placeholder="https://example.com/job-post"/>
+
+                    <button type="button" class="primary-btn" id="checkLinkBtn">
+                    Check Link
+                    <i class="fa-solid fa-link"></i>
+                    </button>
+
+                    <div id="linkResult" aria-live="polite"></div>
+
+                    <small>
+                        This checks basic URL patterns, not the actual webpage content.
+                    </small>
+                </div>
+                <div class="question">
                     <h3>1. Is the recruiter asking you to pay money?</h3>
                     <label>
                         <input name="payment" required="" type="radio" value="yes" />
