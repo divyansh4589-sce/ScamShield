@@ -2,6 +2,8 @@
 
 ScamShield is a frontend-based web application designed to help users identify suspicious job offers, understand common online job scams, and learn how to stay safe from fraudulent recruitment activities.
 
+**Live demo:** https://divyansh4589-sce.github.io/ScamShield/
+
 The project provides an interactive Scam Checker, a Scam Reporting Form, a Scam Awareness Library, and a Safety Guide through a clean and user-friendly dashboard.
 
 ## 🚀 Features
